@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "chattweaks",
+    "name": "Chat Tweaks",
+    "description": "Chat history, filtering, search, tabs, and context actions.",
+    "version": "${version}",
+    "mcversion": "1.8.9",
+    "clientSideOnly": true,
+    "dependencies": [
+      "required-after:oneconfig"
+    ],
+    "authorList": [
+      "Tarot"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "compatibilityLevel": "JAVA_8",
+  "package": "com.thirdwick.chattweaks.mixin",
+  "refmap": "chat-tweaks-refmap.json",
+  "mixins": [
+    "GuiNewChatAccessor",
+    "GuiNewChatMixin",
+    "GuiScreenMixin"
+  ]
+}
